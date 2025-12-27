@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwindcss</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="text-gray-800">
+
+<!-- HEADER -->
+<header class="border-b">
+  <div class="px-10 py-6 flex items-center justify-between">
+    <div class="text-2xl font-bold">SaaS</div>
+
+    <nav class="hidden md:block">
+      <ul class="flex items-center gap-6">
+        <li><a href="#" class="hover:font-bold">Home</a></li>
+        <li><a href="#" class="hover:font-bold">About</a></li>
+        <li><a href="#" class="hover:font-bold">Gallery</a></li>
+        <li><a href="#" class="hover:font-bold">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<main>
+  <section 
+  class="relative h-[450px] bg-cover bg-center"
+  style="background-image: url('imgg.jpg');"
+>
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/30"></div>
+
+  <!-- Content -->
+  <div class="relative h-full flex items-center">
+    <div class="px-10 max-w-2xl text-white">
+      <h1 class="text-5xl font-bold mb-4">
+        SaaS Welcomes You
+      </h1>
+
+      <p class="text-lg text-gray-200 mb-6">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Beatae quo consequatur delectus deserunt quia nesciunt.
+      </p>
+
+      <a href="#" class="inline-block bg-blue-600 px-6 py-3 rounded hover:bg-blue-700 transition">
+        Call to action
+      </a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FEATURES SECTION -->
+  <section class="py-16">
+    <div class="container mx-auto px-10">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        Our Features
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 border rounded-lg">
+          <h3 class="text-xl font-semibold mb-3">Fast</h3>
+          <p>Optimized for speed and performance.</p>
+        </div>
+
+        <div class="p-6 border rounded-lg">
+          <h3 class="text-xl font-semibold mb-3">Responsive</h3>
+          <p>Looks great on all screen sizes.</p>
+        </div>
+
+        <div class="p-6 border rounded-lg">
+          <h3 class="text-xl font-semibold mb-3">Modern</h3>
+          <p>Clean and modern UI design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- SIMPLE EXTRA FEATURE -->
+<section class="py-14 bg-gray-50">
+  <div class="container mx-auto px-10 max-w-4xl text-center">
+    
+    <h2 class="text-2xl font-bold mb-4">
+      Why this SaaS?
+    </h2>
+
+    <p class="text-gray-600 mb-6">
+      This project is built to understand how a basic SaaS homepage works.
+      It focuses on layout, responsiveness, and clean UI using Tailwind CSS.
+    </p>
+
+    <div class="flex flex-col md:flex-row justify-center gap-6 text-sm">
+      <div class="px-6 py-4 border rounded">
+        Simple Layout
+      </div>
+      <div class="px-6 py-4 border rounded">
+        Beginner Friendly
+      </div>
+      <div class="px-6 py-4 border rounded">
+        Modern Design
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- UNIQUE USE CASE SECTION -->
+<section class="py-16 bg-gray-50">
+  <div class="container mx-auto px-10 max-w-5xl">
+    
+    <h2 class="text-2xl font-bold text-center mb-10">
+      How students can use this SaaS
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="p-6 border rounded-lg group hover:bg-white transition">
+        <h3 class="font-semibold mb-2">Project Tracking</h3>
+        <p class="text-gray-600 text-sm">
+          Organize college projects and keep track of progress.
+        </p>
+        <p class="text-xs text-blue-600 mt-3 opacity-0 group-hover:opacity-100 transition">
+          Example: Mini project, final year project
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="p-6 border rounded-lg group hover:bg-white transition">
+        <h3 class="font-semibold mb-2">Task Management</h3>
+        <p class="text-gray-600 text-sm">
+          Manage daily tasks in a simple and clean interface.
+        </p>
+        <p class="text-xs text-blue-600 mt-3 opacity-0 group-hover:opacity-100 transition">
+          Example: Assignments, deadlines
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="p-6 border rounded-lg group hover:bg-white transition">
+        <h3 class="font-semibold mb-2">Learning Dashboard</h3>
+        <p class="text-gray-600 text-sm">
+          View learning resources and progress in one place.
+        </p>
+        <p class="text-xs text-blue-600 mt-3 opacity-0 group-hover:opacity-100 transition">
+          Example: Web, cloud, coding practice
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-300 py-6">
+  <div class="container mx-auto px-10 text-center">
+    © 2025 Your Website. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
